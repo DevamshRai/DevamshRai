@@ -1,0 +1,2 @@
+# graphify's own installed skill/config files aren't part of this project's codebase
+.claude/

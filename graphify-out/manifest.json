@@ -1,10 +1,4 @@
 {
-  ".claude/settings.json": {
-    "mtime": 1787845457.4914844,
-    "seen": 1787845467.4819984,
-    "ast_hash": "8e354e95633a2e8f9b91523377f1968c",
-    "semantic_hash": "8e354e95633a2e8f9b91523377f1968c"
-  },
   "decision-agent/app/api/decide/route.js": {
     "mtime": 1787762381.033638,
     "seen": 1787845467.4820018,
@@ -34,5 +28,23 @@
     "seen": 1787845467.482008,
     "ast_hash": "3126b5075910cc8a860a35bf9c2c0fa5",
     "semantic_hash": "3126b5075910cc8a860a35bf9c2c0fa5"
+  },
+  "CLAUDE.md": {
+    "mtime": 1787845457.4912937,
+    "seen": 1787845535.576777,
+    "ast_hash": "82efb97a359f5c7290bf2513d14686be",
+    "semantic_hash": ""
+  },
+  "decision-agent/AGENTS.md": {
+    "mtime": 1787769586.6288495,
+    "seen": 1787845535.5767777,
+    "ast_hash": "01e8142356e15c3404e0d84c48187cd0",
+    "semantic_hash": ""
+  },
+  "decision-agent/CLAUDE.md": {
+    "mtime": 1787769586.6288495,
+    "seen": 1787845535.5767784,
+    "ast_hash": "5c27369b226fcf2be8a6cfe52224e767",
+    "semantic_hash": ""
   }
 }
